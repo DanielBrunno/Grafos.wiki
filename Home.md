@@ -2,4 +2,4 @@
 
 ## ´Atividade da matéria de estrutura de dados não lineares.´
 
-__teste__
+~~teste~~
